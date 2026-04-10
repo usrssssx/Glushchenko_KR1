@@ -1,7 +1,5 @@
-cat > testfile.sh << 'EOF'
+touch testfile.sh
 
-echo "testfile.sh created"
-EOF
 chmod +x testfile.sh
 
 ls -l
@@ -9,9 +7,9 @@ ls -l
 uname -a
 uname -r
 
-cd tasks/templates || exit 1
+cd tasks/templates
 
 whoami
 
-curl -L "https://www.fa.ru/" -o "Глушенко.txt"
+curl -L "https://www.fa.ru/" -o "Глущенко.txt"
 
